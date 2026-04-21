@@ -1,0 +1,42 @@
+body {
+  font-family: "Open Sans", "Helvetica Neue", Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#myDiv {
+  margin: 12px;
+}
+button {
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  cursor: pointer;
+  background-color: #fc9927;
+  color: #fff;
+  display: inline-block;
+  box-sizing: border-box;
+  min-height: 32px;
+  min-width: 32px;
+  padding: 0 12px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  outline-color: #9ce;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin: 0 0 12px;
+}
+button:hover {
+  background-color: #f09124;
+}
+button:active {
+  background-color: #e38922;
+}
+#output {
+  font-family: "Roboto Mono", "Courier New", Courier, monospace;
+}
